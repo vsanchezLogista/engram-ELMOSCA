@@ -8,6 +8,14 @@
       "sessions": 1,
       "memories": 1,
       "prompts": 0
+    },
+    {
+      "id": "0e3264ce",
+      "created_by": "vsanchez",
+      "created_at": "2026-04-22T10:51:03Z",
+      "sessions": 2,
+      "memories": 14,
+      "prompts": 0
     }
   ]
 }
