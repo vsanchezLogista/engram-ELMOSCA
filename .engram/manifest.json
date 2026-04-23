@@ -16,6 +16,14 @@
       "sessions": 2,
       "memories": 14,
       "prompts": 0
+    },
+    {
+      "id": "2ccad090",
+      "created_by": "vsanchez",
+      "created_at": "2026-04-23T14:16:53Z",
+      "sessions": 3,
+      "memories": 6,
+      "prompts": 0
     }
   ]
 }
